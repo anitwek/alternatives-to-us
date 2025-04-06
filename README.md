@@ -2,7 +2,7 @@
 
 A collectively curated list of non-US-based alternatives to popular services, because it is time to prioritise our privacy, security, and digital sovereignty.
 
-## 🚨 Did You Know? 
+## 🚨 Did You Know?
 
 🚩 **If you use a US-based service, your private data is NOT yours.**  
 
@@ -52,6 +52,7 @@ This list is a **community-driven effort** and we encourage:
 - [Office Suites](#office-suites)
 - [Web Browsers](#web-browsers)
 - [Video Conferencing](#video-conferencing)
+- [Computers and Hardware](#computers-and-hardware)
 - [Operating Systems](#operating-systems)
 - [E-Commerce](#e-commerce)
 - [Money Transfer](#money-transfer)
@@ -137,10 +138,25 @@ offers: Full Office Suite; Works with Microsoft Office Files (.docx, .xlsx, .ppt
 - **Whereby** 🇳🇴: Simple, no apps or downloads required. [Website](https://whereby.com)
 - **BigBlueButton** 🇨🇦: Open-source platform for education. [Website](https://bigbluebutton.org)
 
+## Computers and Hardware
+- **Tuxedo Computers** 🇩🇪: Linux tailored computers. [Website](https://www.tuxedocomputers.com/index.php)
+- **Laptop With Linux** 🇳🇱: Laptops and Mini PCs with Linux pre-installed of your choice. [Website](https://laptopwithlinux.com)
+- **SKIKK** 🇳🇱: Laptops and Computers with Linux as an option. [Website](https://www.skikk.eu)
+- **Star Labs Systems** 🇬🇧: Privacy-focused computers with Linux. (Intel Management Engine disabled by default). [Website](https://starlabs.systems)
+- **NovaCustom** 🇳🇱: Customizable privacy-focused laptops. [Website](https://novacustom.com)
+- **Slimbook** 🇪🇸: Laptops, PC, servers and more GNU/Linux hardware ecosystem. [Website](https://slimbook.com/en/)
+- **PCSpecialist** 🇩🇪🇳🇱🇬🇧: Laptops, PC, servers and more, usually with Windows but configurable not to include an OS. [Website](https://www.pcspecialist.com)
+- **MNT Research** 🇩🇪: Open-source and Open-Hardware computers. [Website](https://mntre.com/index.html)
+- **Raspberry PI** 🇬🇧: Single-Board Computer for IoT and low-power computing. [Website](https://www.raspberrypi.com)
+- **Arduino** 🇮🇹: Open-source hardware for electronics and prototyping. [Website](https://www.arduino.cc)
+
 ## Operating Systems
 - **Ubuntu** 🇬🇧: Linux OS for desktops and servers. [Website](https://ubuntu.com)
 - **Debian** 🌐: Open-source Linux distribution. [Website](https://debian.org)
 - **Elementary OS** 🌐: Privacy-focused Linux OS. [Website](https://elementary.io)
+- **Tuxedo OS** 🇩🇪: Ubuntu-base, performance-focused Linux OS. [Website](https://www.tuxedocomputers.com/en/TUXEDO-OS_1.tuxedo)
+- **openSUSE OS** 🇩🇪: Great Linux OS almost entirely made in Germany. [Website](https://www.opensuse.org)
+- **Zorin OS** 🇮🇪: Ubuntu-based Linux Desktop alternative to Windows. [Website](https://zorin.com/os/)
 
 ## E-Commerce
 - **Zalando** 🇩🇪: Fashion and lifestyle retailer. [Website](https://zalando.com)
