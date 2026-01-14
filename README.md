@@ -70,6 +70,7 @@ This list is a **community-driven effort** and we encourage:
 - **Tutanota** 🇩🇪: Secure and private. [Website](https://tutanota.com)
 - **Mailfence** 🇧🇪: Privacy-focused with additional features. [Website](https://mailfence.com)
 - **Posteo** 🇩🇪: Environmentally friendly and privacy-respecting. [Website](https://posteo.de)
+- **Iroco** 🇫🇷: Environmentally friendly and open source advocate. [Website](https://iroco.co)
 
 ## Search Engines
 - **Qwant** 🇫🇷: Privacy-focused, no tracking. [Website](https://qwant.com)
