@@ -59,6 +59,7 @@ This list is a **community-driven effort** and we encourage:
 - [File Sharing](#file-sharing)
 - [Music Streaming](#music-streaming)
 - [AI Chatbots](#ai-chatbots)
+- [AI APIs](#ai-apis)
 - [Maps/Navigation](#mapsnavigation)
 - [Gaming Platforms/Steam Alternatives](#gaming-platformssteam-alternatives)
 - [More EU-Based Alternatives & Resources](#more-eu-based-alternatives--resources)  ← **(NEW SECTION!)**
@@ -175,6 +176,9 @@ offers: Full Office Suite; Works with Microsoft Office Files (.docx, .xlsx, .ppt
 - **Mistral AI** 🇫🇷: fully open-source, flexibility and transparency for developers. Committed to privacy and innovation, strong alternative to closed-source AI like ChatGPT. Mistral (also called Le Chat) is 100% free, unlike ChatGPT that forces you to pay their subscription because their free version is weak.
   [Website](https://www.mistral.ai)
 - **Bielik AI** 🇵🇱: open-source chatbot with a unique approach to information delivery. Bielik provides accurate and reliable responses while being transparent about potential halucinations. Continuously developed by an open, active community. [Website](https://bielik.ai/)
+
+## AI APIs
+- **2BA.AI** 🇩🇰: OpenAI-compatible AI gateway hosted in the EU with zero logging. A GDPR-native alternative to the OpenAI API for developers — request and response data never leaves European infrastructure. Flat subscription with predictable capacity instead of token-metered bills. [Website](https://2ba.ai)
 
 ## Maps/Navigation
 - **Mapy** 🇨🇿 - strong alternative to Google Maps, especially for users in Europe and those looking for a privacy-focused mapping service; FREE, detailed maps, offline maps, navigation, privacy-focused, travel info. [Website](https://en.mapy.cz)
