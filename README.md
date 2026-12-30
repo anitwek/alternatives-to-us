@@ -191,6 +191,7 @@ offers: Full Office Suite; Works with Microsoft Office Files (.docx, .xlsx, .ppt
 🔔 Looking for even more EU-based services? Check out this **comprehensive list** of alternatives that prioritize privacy (GDPR), security, and independence from US Big Tech:  
 
 - **Ultimate List of EU-Based Alternatives** 🇪🇺: Covers even more social media, cloud storage, emails, VPNs, payments, and more. [Website](https://european-alternatives.eu/alternatives-to)
+- **Altworthy** 🇳🇱: Find alternatives to Big Tech apps and compare their owners, countries and licences using dated sources. [Website](https://altworthy.com/)
   
 📌
 ## Contributions
